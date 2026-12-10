@@ -1,0 +1,4 @@
+2026/12/04-12:17:31.427 8204 Creating DB C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\Sync Data\LevelDB since it was missing.
+2026/12/04-12:17:31.518 8204 Reusing MANIFEST C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/12/04-12:17:31.520 8204 Recovering log #3
+2026/12/04-12:17:31.520 8204 Reusing old log C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\Sync Data\LevelDB/000003.log 

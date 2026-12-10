@@ -1,0 +1,4 @@
+2026/12/04-12:17:31.529 8950 Creating DB C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\shared_proto_db since it was missing.
+2026/12/04-12:17:31.538 8950 Reusing MANIFEST C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\shared_proto_db/MANIFEST-000001
+2026/12/04-12:17:31.539 8950 Recovering log #3
+2026/12/04-12:17:31.539 8950 Reusing old log C:\Users\donna\OneDrive\Desktop\BotWhatsapp\.wwebjs_auth\session\Default\shared_proto_db/000003.log 
